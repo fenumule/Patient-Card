@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Patient registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Patient registration</h1>
+  <form action="register" method="post">
+    <label>Full name <input name="name" maxlength="100" required></label>
+    <label>Age <input name="age" type="number" min="0" max="130" required></label>
+    <label>Phone <input name="phone" pattern="\+?[0-9]{7,15}" required></label>
+    <label>Specialist doctor
+      <select name="specialist" required>
+        <option value="">Choose one</option>
+        <option>General</option>
+        <option>Skin</option>
+        <option>ENT (ear, nose and throat)</option>
+        <option>Eye</option>
+        <option>Dentist</option>
+      </select>
+    </label>
+    <label>Appointment date <input name="date" type="date" required></label>
+    <button>Get my card</button>
+  </form>
+</body>
+</html>
